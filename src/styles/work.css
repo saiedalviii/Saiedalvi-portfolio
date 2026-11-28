@@ -6,7 +6,6 @@
 .pt1{font:400 32px Montserrat;color:#141414;white-space:nowrap;display:inline-flex}
 .pt1 span{display:inline-block;animation:lrise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*35ms)}
 .pt1.ready span{animation:none;transition:transform .35s cubic-bezier(.3,.7,.3,1),color .35s}
-.pt1.ready:hover span{transform:translateY(-3px);color:#780732;transition-delay:calc(var(--i)*18ms)}
 @keyframes lrise{from{transform:translateY(60%);opacity:0}to{transform:none;opacity:1}}
 .pdash{display:block;height:1px;width:26px;background:#c9c9c9;transition:width .5s cubic-bezier(.3,.7,.3,1),background .3s;flex:none}
 .pj[data-view=grid] .pdash,.pj[data-view=grid] .pn{display:none}
